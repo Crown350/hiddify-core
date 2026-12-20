@@ -1,3 +1,7 @@
+> **Fork notice:** This repository is a fork of [`1andrevich/hiddify-core`](https://github.com/1andrevich/hiddify-core) (upstream: [`hiddify/hiddify-core`](https://github.com/hiddify/hiddify-core)).
+> - **Custom addition:** [`.github/workflows/openwrt-mipsel-24kc.yml`](.github/workflows/openwrt-mipsel-24kc.yml) — a manual `workflow_dispatch` GitHub Actions workflow that builds OpenWrt `mipsel_24kc` (softfloat) `.ipk` packages from `hiddify/hiddify-core` release tags.
+> - **Upstream status:** Upstream `1andrevich/hiddify-core` later added native `mipsel_24kc` and `mips_24kc` softfloat builds in commit `75bbfb1` (`2026-06-22`). All upstream source code, history, and [`LICENSE.md`](LICENSE.md) (**GNU GPL v3.0** with Section 7 NonCommercial, ShareAlike, no-app-store, and direct-fork attribution terms) are preserved unchanged.
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/hiddify/hiddify.com/refs/heads/main/docs/assets/hiddify-app-logo.svg" alt="Hiddify Logo" width="128">
 </p>
